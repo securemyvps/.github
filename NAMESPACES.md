@@ -1,7 +1,7 @@
 # SecureMyVPS — namespace registry
 
 Canonical list of **owned**, **reserved**, and **unclaimed** public identifiers for the `securemyvps` project.
-Last updated: **2026-11-26** (Phase 0).
+Last updated: **2026-12-12** (Phase 0).
 
 Sibling organization: [`vpsinspect`](https://github.com/vpsinspect/.github/blob/main/NAMESPACES.md).
 
@@ -23,7 +23,7 @@ it is not a reservation — anyone can still claim it.
 | Registry | Identifier | Status | Notes |
 |---|---|---|---|
 | Homebrew | `securemyvps/tap/securemyvps` | **Reserved** | Formula written in Phase 2+; install from `securemyvps/homebrew-tap` |
-| npm | `securemyvps`, `@securemyvps/cli` | **Available** | Wrapper deferred; register a private stub before Phase 2 |
+| npm | `securemyvps`, `@securemyvps/cli` | **Claimed** | Public `0.0.0-reserved` placeholders (2026-12-12); no lifecycle scripts |
 | PyPI | `securemyvps` | **Available** | Not used in v1 |
 | RubyGems | `securemyvps` | **Available** | Not used in v1 |
 | crates.io | `securemyvps` | **Available** | Not used (Go project) |
